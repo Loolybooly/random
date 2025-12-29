@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<!-- Welp, I can't figure out how to make the ratio input visible on mobile, another L for the mobile users. -->
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Double Rod with Custom Ratio</title>
+
+    <!-- discord embed -->
+    <meta property="og:title" content="Pi Visualized" />
+    <meta property="og:description" content="Visualize the digits of pi" />
+    <meta property="og:image" content="https://i.imgur.com/veoddLY.png" />
+    <meta property="og:url" content="https://pi-visualized.vercel.app" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="https://i.imgur.com/sPxq6s5.png" type="image/png" />
+
+    <!-- twitter (NOT X) embed u STUPID elon -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pi Visualized" />
+    <meta name="twitter:description" content="Visualize the digits of pi" />
+    <meta name="twitter:image" content="https://i.imgur.com/veoddLY.png" />
+    <meta name="twitter:url" content="https://pi-visualized.vercel.app" />
+    <meta name="twitter:site" content="@LoolyTunes" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="controls">
+            <button id="reset-btn">Reset View</button>
+            <button id="pause-btn">Pause</button>
+            <button id="speed-up-btn">Speed Up</button>
+            <button id="speed-down-btn">Slow Down</button>
+            <button id="clear-btn">Clear Path</button>
+
+            <div class="ratio-control">
+                <label>Ratio (n)</label>
+                <input type="number" id="ratio-input"
+                    value="3.14159265358979323846264338327950288419716939937510582097494459230781640628620899862803482534211706798214808651328230664709384460955058223172535940812848111745028410270193852110555964462294895493038196442881097566593344612847564823378678316527120190914564856692346034861045432664821339360726024914127372458700660631"
+                    step="0.1" min="0.1" max="50" />
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
